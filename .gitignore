@@ -1,0 +1,39 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Base de datos local (no subirla al repo)
+db.sqlite3
+*.sqlite3
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+
+# Logs
+*.log
+
+# Archivos temporales y swap
+*.pot
+*.pyc
+*.pyo
+*.~*
+*.swp
+
+# Variables de entorno
+.env
+*.env
+
+# Frontend (Node.js / React / Vue, etc.)
+node_modules/
+dist/
+build/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
